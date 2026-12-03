@@ -12,4 +12,5 @@ Open a jupyter notebook on GitHub. On top you will find a button 'Open in colab'
 2) Cell cycle model
 3) Somitogenesis/segmentation clock. Here we use a model with two variables.
 4) p53 oscillations
+5) [Extra]  Bifurcation diagram of the Mackey-Glass equation
 
