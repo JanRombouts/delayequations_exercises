@@ -14,3 +14,7 @@ Open a jupyter notebook on GitHub. On top you will find a button 'Open in colab'
 4) p53 oscillations
 5) [Extra]  Bifurcation diagram of the Mackey-Glass equation
 
+Each notebook has a companion with the solution. This is a more-or-less worked out implementation of the solutions to the questions (not always in the optimal way). 
+
+
+
